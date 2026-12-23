@@ -59,9 +59,7 @@ def normalize_city(city: pd.Series) -> pd.Series:
 def _mode_by_zip(frame: pd.DataFrame, column: str) -> pd.Series:
     """Return the most frequent value of ``column`` per ZIP prefix (ties: A to Z)."""
     counts = frame.groupby(["zip_code_prefix", column]).size().rename("n").reset_index()
-    counts = counts.sort_values(
-        ["zip_code_prefix", "n", column], ascending=[True, False, True]
-    )
+    counts = counts.sort_values(["zip_code_prefix", "n", column], ascending=[True, False, True])
     return counts.drop_duplicates("zip_code_prefix").set_index("zip_code_prefix")[column]
 
 
@@ -192,9 +190,7 @@ def transform_reviews(raw: pd.DataFrame) -> pd.DataFrame:
     return reviews.sort_values("order_id")
 
 
-def _haversine_km(
-    lat1: pd.Series, lng1: pd.Series, lat2: pd.Series, lng2: pd.Series
-) -> pd.Series:
+def _haversine_km(lat1: pd.Series, lng1: pd.Series, lat2: pd.Series, lng2: pd.Series) -> pd.Series:
     """Return the great-circle distance in kilometres between two sets of points."""
     lat1, lng1, lat2, lng2 = (np.radians(values) for values in (lat1, lng1, lat2, lng2))
     a = (
@@ -218,9 +214,7 @@ def transform_order_items(
     """
     items = raw.drop_duplicates(["order_id", "order_item_id"])
     coordinates = geolocation.set_index("zip_code_prefix")[["lat", "lng"]]
-    seller_zip = items["seller_id"].map(
-        sellers.set_index("seller_id")["seller_zip_code_prefix"]
-    )
+    seller_zip = items["seller_id"].map(sellers.set_index("seller_id")["seller_zip_code_prefix"])
     customer_zip = (
         items["order_id"]
         .map(raw_orders.set_index("order_id")["customer_id"])

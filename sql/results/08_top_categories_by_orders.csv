@@ -4,7 +4,7 @@ order_rank,product_category,orders,revenue_rank,rank_gap,product_revenue,product
 3,sports_leisure,7673,4,-1,979740.92,127.69
 4,computers_accessories,6654,5,-1,904322.02,135.91
 5,furniture_decor,6425,6,-1,727465.05,113.22
-6,housewares,5847,7,-1,626825.80,107.20
+6,housewares,5847,7,-1,626825.8,107.2
 7,watches_gifts,5604,2,5,1198185.21,213.81
 8,telephony,4183,14,-6,322342.64,77.06
 9,auto,3872,9,0,586585.73,151.49

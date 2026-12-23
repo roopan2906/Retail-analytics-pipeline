@@ -84,9 +84,7 @@ def load_table(connection: Connection, name: str, frame: pd.DataFrame) -> None:
     frame.to_csv(buffer, index=False, header=False, date_format=DATE_FORMAT)
     buffer.seek(0)
     columns = ", ".join(frame.columns)
-    connection.cursor().copy_expert(
-        f"COPY {name} ({columns}) FROM STDIN WITH (FORMAT csv)", buffer
-    )
+    connection.cursor().copy_expert(f"COPY {name} ({columns}) FROM STDIN WITH (FORMAT csv)", buffer)
 
 
 def verify_load(connection: Connection, tables: dict[str, pd.DataFrame]) -> None:

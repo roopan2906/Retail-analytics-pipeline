@@ -1,7 +1,7 @@
 arrival,reviews,avg_review_score,positive_pct,neutral_pct,negative_pct,one_star_pct,share_of_all_negative_pct
 1. More than 7 days early,70929,4.32,83.5,7.5,9.0,6.5,51.9
-2. 1-7 days early,17234,4.20,79.9,9.9,10.2,7.1,14.4
+2. 1-7 days early,17234,4.2,79.9,9.9,10.2,7.1,14.4
 3. On the promised day,1280,4.03,73.7,13.9,12.4,8.5,1.3
 4. 1-3 days late,1852,3.29,53.2,14.7,32.1,25.1,4.8
-5. 4-7 days late,1748,2.10,22.5,9.8,67.7,58.6,9.6
-6. More than 7 days late,2781,1.70,11.7,9.0,79.3,69.8,18.0
+5. 4-7 days late,1748,2.1,22.5,9.8,67.7,58.6,9.6
+6. More than 7 days late,2781,1.7,11.7,9.0,79.3,69.8,18.0

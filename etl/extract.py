@@ -1,9 +1,9 @@
 """Extract stage: make sure the nine raw Olist CSVs exist, then load them.
 
-Kaggle needs an account to download the dataset, so when files are missing from
-``data/raw`` this module fetches the unmodified originals from public GitHub
-mirrors. Every downloaded file is checked against a pinned SHA-256 hash. Files
-already in ``data/raw`` (for example, a manual Kaggle download) are never replaced.
+When files are missing from ``data/raw``, this module fetches the unmodified originals
+from public GitHub mirrors, so no Kaggle account is needed. Every downloaded file is
+checked against a pinned SHA-256 hash. Files already in ``data/raw`` (for example, a
+manual Kaggle download) are never replaced.
 """
 
 from __future__ import annotations

@@ -1,5 +1,5 @@
 revenue_rank,seller_id,seller_city,seller_state,orders,product_revenue,revenue_share_pct,avg_review_score,late_pct
-1,4869f7a5dfa277a7dca6462dcf3b52b2,guariba,SP,1131,229237.63,1.70,4.14,10.5
+1,4869f7a5dfa277a7dca6462dcf3b52b2,guariba,SP,1131,229237.63,1.7,4.14,10.5
 2,53243585a1d6dc2643021fd1853d8905,lauro de freitas,BA,358,222776.05,1.65,4.13,3.4
 3,4a3ca9315b744ce9f8e9374361493884,ibitinga,SP,1804,200326.12,1.48,3.83,9.7
 4,fa1c13f2614d7b5c4749cbc52fecda94,sumare,SP,584,192842.13,1.43,4.34,9.2
@@ -8,4 +8,4 @@ revenue_rank,seller_id,seller_city,seller_state,orders,product_revenue,revenue_s
 7,da8622b14eb17ae2831f4ac5b9dab84a,piracicaba,SP,1314,160236.57,1.19,4.18,6.6
 8,7a67c85e85bb2ce8582c35f2203ad736,sao paulo,SP,1159,141715.54,1.05,4.25,5.2
 9,1025f0e2d44d7041d6cf58b6550e0bfa,sao paulo,SP,915,138968.55,1.03,3.99,7.9
-10,955fee9216a65b617aa5c0531780ce60,sao paulo,SP,1286,135159.70,1.00,4.16,6.1
+10,955fee9216a65b617aa5c0531780ce60,sao paulo,SP,1286,135159.7,1.0,4.16,6.1

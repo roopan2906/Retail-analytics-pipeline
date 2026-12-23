@@ -1,11 +1,11 @@
 revenue_rank,product_category,product_revenue,revenue_share_pct,orders,order_rank,items_sold,avg_item_price
 1,health_beauty,1255695.13,9.31,8800,2,9634,130.34
-2,watches_gifts,1198185.21,8.88,5604,7,5970,200.70
+2,watches_gifts,1198185.21,8.88,5604,7,5970,200.7
 3,bed_bath_table,1035964.06,7.68,9399,1,11097,93.36
 4,sports_leisure,979740.92,7.26,7673,3,8590,114.06
-5,computers_accessories,904322.02,6.70,6654,4,7781,116.22
+5,computers_accessories,904322.02,6.7,6654,4,7781,116.22
 6,furniture_decor,727465.05,5.39,6425,5,8298,87.67
-7,housewares,626825.80,4.65,5847,6,6915,90.65
-8,cool_stuff,620770.49,4.60,3616,11,3779,164.27
+7,housewares,626825.8,4.65,5847,6,6915,90.65
+8,cool_stuff,620770.49,4.6,3616,11,3779,164.27
 9,auto,586585.73,4.35,3872,9,4204,139.53
 10,garden_tools,481009.94,3.56,3505,12,4328,111.14
