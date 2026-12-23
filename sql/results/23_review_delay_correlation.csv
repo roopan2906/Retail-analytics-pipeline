@@ -1,0 +1,4 @@
+delivery_measure,orders,correlation_with_review_score
+is_late,95824,-0.392
+delivery_time_days,95824,-0.334
+delay_days,95824,-0.267

@@ -1,0 +1,4 @@
+order_band,customers,customer_share_pct,revenue,revenue_share_pct,revenue_per_customer
+1 order,92102,96.96,14848602.89,94.34,161.22
+2 orders,2652,2.79,772042.74,4.91,291.12
+3+ orders,236,0.25,118491.38,0.75,502.08

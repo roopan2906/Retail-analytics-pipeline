@@ -1,0 +1,5 @@
+basket_size,orders,order_share_pct,avg_order_value,revenue_per_item,freight_per_item,mixed_basket_pct
+1 item,88438,90.06,150.51,150.51,20.37,0.0
+2 items,7489,7.63,211.43,105.72,18.59,33.5
+3 items,1319,1.34,293.12,97.63,18.38,34.6
+4+ items,953,0.97,480.65,96.88,18.73,28.0

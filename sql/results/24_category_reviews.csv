@@ -1,0 +1,11 @@
+list,product_category,reviews,avg_review_score,negative_pct,late_pct
+Best,books_general_interest,501,4.5,7.2,6.3
+Best,books_technical,257,4.4,10.1,8.2
+Best,food_drink,225,4.4,5.3,3.6
+Best,luggage_accessories,1026,4.34,8.9,4.2
+Best,food,444,4.28,11.3,6.9
+Worst,construction_tools_safety,164,3.87,20.1,2.5
+Worst,home_comfort,395,3.86,19.2,9.5
+Worst,audio,346,3.84,21.7,11.6
+Worst,fashion_male_clothing,110,3.73,25.5,3.8
+Worst,office_furniture,1262,3.62,22.7,8.0

@@ -1,0 +1,10 @@
+{
+  "name": "Olist Retail Analytics",
+  "dataColors": ["#1F3A5F", "#3A7CA5", "#E07A3F", "#A9CCE3", "#6B7885", "#C9D1D9", "#2E8B7A", "#B5533C"],
+  "background": "#FFFFFF",
+  "foreground": "#22303C",
+  "tableAccent": "#1F3A5F",
+  "good": "#2E8B7A",
+  "neutral": "#C9D1D9",
+  "bad": "#E07A3F"
+}
