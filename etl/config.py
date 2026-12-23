@@ -30,3 +30,9 @@ TABLES: tuple[str, ...] = (
     "order_payments",
     "order_reviews",
 )
+
+# Warehouse views exported to data/processed for Power BI, with their sort key.
+DASHBOARD_VIEWS: dict[str, str] = {
+    "customer_rfm": "customer_unique_id",
+    "dashboard_orders": "order_id",
+}

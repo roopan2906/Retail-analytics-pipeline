@@ -16,7 +16,7 @@ import pandas as pd
 import psycopg2
 from psycopg2.extensions import connection as PostgresConnection
 
-from config import PROCESSED_DIR, SCHEMA_FILE, SQLITE_PATH, TABLES
+from config import DASHBOARD_VIEWS, PROCESSED_DIR, SCHEMA_FILE, SQLITE_PATH, TABLES
 
 Connection = sqlite3.Connection | PostgresConnection
 
@@ -115,8 +115,16 @@ def verify_load(connection: Connection, tables: dict[str, pd.DataFrame]) -> None
     logger.info("Revenue reconciled with payments: R$ %s", f"{order_revenue:,.2f}")
 
 
+def export_dashboard_views(connection: Connection, directory: Path = PROCESSED_DIR) -> None:
+    """Write the analytical views to ``<directory>/<view>.csv`` for Power BI."""
+    for view, sort_key in DASHBOARD_VIEWS.items():
+        frame = fetch_frame(connection, f"SELECT * FROM {view} ORDER BY {sort_key}")
+        frame.convert_dtypes().to_csv(directory / f"{view}.csv", index=False)
+        logger.info("Exported view %-17s %7s rows", view, f"{len(frame):,}")
+
+
 def load_all(connection: Connection, tables: dict[str, pd.DataFrame]) -> None:
-    """Rebuild the warehouse, verify it and export the RFM view for the dashboard.
+    """Rebuild the warehouse, verify it and export the views for the dashboard.
 
     Args:
         connection: Open warehouse connection.
@@ -128,7 +136,4 @@ def load_all(connection: Connection, tables: dict[str, pd.DataFrame]) -> None:
         load_table(connection, name, tables[name])
     verify_load(connection, tables)
     connection.commit()
-
-    rfm = fetch_frame(connection, "SELECT * FROM customer_rfm ORDER BY customer_unique_id")
-    rfm.to_csv(PROCESSED_DIR / "customer_rfm.csv", index=False)
-    logger.info("Exported customer_rfm.csv %9s rows", f"{len(rfm):,}")
+    export_dashboard_views(connection)

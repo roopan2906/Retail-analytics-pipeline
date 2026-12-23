@@ -10,13 +10,13 @@ query,row_number,column_name,value
 01_revenue_trends,2,revenue,283621.94
 01_revenue_trends,2,mom_growth_pct,107.0
 01_revenue_trends,2,revenue_3_month_avg,210314.35
-01_revenue_trends,2,cumulative_revenue,420628.7
+01_revenue_trends,2,cumulative_revenue,420628.70
 01_revenue_trends,3,order_year_month,2017-03
 01_revenue_trends,3,orders,2617
-01_revenue_trends,3,revenue,425656.4
+01_revenue_trends,3,revenue,425656.40
 01_revenue_trends,3,mom_growth_pct,50.1
 01_revenue_trends,3,revenue_3_month_avg,282095.03
-01_revenue_trends,3,cumulative_revenue,846285.1
+01_revenue_trends,3,cumulative_revenue,846285.10
 01_revenue_trends,4,order_year_month,2017-04
 01_revenue_trends,4,orders,2377
 01_revenue_trends,4,revenue,405988.38
@@ -81,7 +81,7 @@ query,row_number,column_name,value
 01_revenue_trends,14,orders,6625
 01_revenue_trends,14,revenue,979966.23
 01_revenue_trends,14,mom_growth_pct,-11.1
-01_revenue_trends,14,revenue_3_month_avg,981506.7
+01_revenue_trends,14,revenue_3_month_avg,981506.70
 01_revenue_trends,14,cumulative_revenue,9175097.29
 01_revenue_trends,15,order_year_month,2018-03
 01_revenue_trends,15,orders,7168
@@ -117,7 +117,7 @@ query,row_number,column_name,value
 01_revenue_trends,20,orders,6421
 01_revenue_trends,20,revenue,996896.15
 01_revenue_trends,20,mom_growth_pct,-4.1
-01_revenue_trends,20,revenue_3_month_avg,1019090.2
+01_revenue_trends,20,revenue_3_month_avg,1019090.20
 01_revenue_trends,20,cumulative_revenue,15687157.17
 02_top_sellers,1,revenue_rank,1
 02_top_sellers,1,seller_id,4869f7a5dfa277a7dca6462dcf3b52b2
@@ -125,7 +125,7 @@ query,row_number,column_name,value
 02_top_sellers,1,seller_state,SP
 02_top_sellers,1,orders,1131
 02_top_sellers,1,product_revenue,229237.63
-02_top_sellers,1,revenue_share_pct,1.7
+02_top_sellers,1,revenue_share_pct,1.70
 02_top_sellers,1,avg_review_score,4.14
 02_top_sellers,1,late_pct,10.5
 02_top_sellers,2,revenue_rank,2
@@ -205,8 +205,8 @@ query,row_number,column_name,value
 02_top_sellers,10,seller_city,sao paulo
 02_top_sellers,10,seller_state,SP
 02_top_sellers,10,orders,1286
-02_top_sellers,10,product_revenue,135159.7
-02_top_sellers,10,revenue_share_pct,1.0
+02_top_sellers,10,product_revenue,135159.70
+02_top_sellers,10,revenue_share_pct,1.00
 02_top_sellers,10,avg_review_score,4.16
 02_top_sellers,10,late_pct,6.1
 03_executive_kpis,1,gross_payments,16008872.12
@@ -236,7 +236,7 @@ query,row_number,column_name,value
 04_yoy_growth,3,order_month,03
 04_yoy_growth,3,orders_2017,2617
 04_yoy_growth,3,orders_2018,7168
-04_yoy_growth,3,revenue_2017,425656.4
+04_yoy_growth,3,revenue_2017,425656.40
 04_yoy_growth,3,revenue_2018,1152736.74
 04_yoy_growth,3,orders_yoy_pct,173.9
 04_yoy_growth,3,revenue_yoy_pct,170.8
@@ -296,7 +296,7 @@ query,row_number,column_name,value
 05_revenue_by_state,2,customers,12242
 05_revenue_by_state,2,revenue,2115994.28
 05_revenue_by_state,2,revenue_share_pct,13.44
-05_revenue_by_state,2,cumulative_share_pct,50.8
+05_revenue_by_state,2,cumulative_share_pct,50.80
 05_revenue_by_state,2,avg_order_value,166.64
 05_revenue_by_state,3,revenue_rank,3
 05_revenue_by_state,3,customer_state,MG
@@ -310,7 +310,7 @@ query,row_number,column_name,value
 05_revenue_by_state,4,customer_state,RS
 05_revenue_by_state,4,orders,5417
 05_revenue_by_state,4,customers,5234
-05_revenue_by_state,4,revenue,877803.8
+05_revenue_by_state,4,revenue,877803.80
 05_revenue_by_state,4,revenue_share_pct,5.58
 05_revenue_by_state,4,cumulative_share_pct,68.09
 05_revenue_by_state,4,avg_order_value,162.05
@@ -318,7 +318,7 @@ query,row_number,column_name,value
 05_revenue_by_state,5,customer_state,PR
 05_revenue_by_state,5,orders,4983
 05_revenue_by_state,5,customers,4825
-05_revenue_by_state,5,revenue,794653.2
+05_revenue_by_state,5,revenue,794653.20
 05_revenue_by_state,5,revenue_share_pct,5.05
 05_revenue_by_state,5,cumulative_share_pct,73.14
 05_revenue_by_state,5,avg_order_value,159.47
@@ -328,7 +328,7 @@ query,row_number,column_name,value
 05_revenue_by_state,6,customers,3502
 05_revenue_by_state,6,revenue,608180.51
 05_revenue_by_state,6,revenue_share_pct,3.86
-05_revenue_by_state,6,cumulative_share_pct,77.0
+05_revenue_by_state,6,cumulative_share_pct,77.00
 05_revenue_by_state,6,avg_order_value,168.94
 05_revenue_by_state,7,revenue_rank,7
 05_revenue_by_state,7,customer_state,BA
@@ -398,7 +398,7 @@ query,row_number,column_name,value
 05_revenue_by_state,15,customer_state,MA
 05_revenue_by_state,15,orders,736
 05_revenue_by_state,15,customers,715
-05_revenue_by_state,15,revenue,150691.7
+05_revenue_by_state,15,revenue,150691.70
 05_revenue_by_state,15,revenue_share_pct,0.96
 05_revenue_by_state,15,cumulative_share_pct,94.61
 05_revenue_by_state,15,avg_order_value,204.74
@@ -430,15 +430,15 @@ query,row_number,column_name,value
 05_revenue_by_state,19,customer_state,RN
 05_revenue_by_state,19,orders,482
 05_revenue_by_state,19,customers,471
-05_revenue_by_state,19,revenue,101908.6
+05_revenue_by_state,19,revenue,101908.60
 05_revenue_by_state,19,revenue_share_pct,0.65
-05_revenue_by_state,19,cumulative_share_pct,97.7
+05_revenue_by_state,19,cumulative_share_pct,97.70
 05_revenue_by_state,19,avg_order_value,211.43
 05_revenue_by_state,20,revenue_rank,20
 05_revenue_by_state,20,customer_state,AL
 05_revenue_by_state,20,orders,411
 05_revenue_by_state,20,customers,399
-05_revenue_by_state,20,revenue,96252.7
+05_revenue_by_state,20,revenue,96252.70
 05_revenue_by_state,20,revenue_share_pct,0.61
 05_revenue_by_state,20,cumulative_share_pct,98.31
 05_revenue_by_state,20,avg_order_value,234.19
@@ -457,7 +457,7 @@ query,row_number,column_name,value
 05_revenue_by_state,22,revenue,61103.85
 05_revenue_by_state,22,revenue_share_pct,0.39
 05_revenue_by_state,22,cumulative_share_pct,99.17
-05_revenue_by_state,22,avg_order_value,219.8
+05_revenue_by_state,22,avg_order_value,219.80
 05_revenue_by_state,23,revenue_rank,23
 05_revenue_by_state,23,customer_state,RO
 05_revenue_by_state,23,orders,246
@@ -486,8 +486,8 @@ query,row_number,column_name,value
 05_revenue_by_state,26,customer_state,AP
 05_revenue_by_state,26,orders,68
 05_revenue_by_state,26,customers,67
-05_revenue_by_state,26,revenue,16262.8
-05_revenue_by_state,26,revenue_share_pct,0.1
+05_revenue_by_state,26,revenue,16262.80
+05_revenue_by_state,26,revenue_share_pct,0.10
 05_revenue_by_state,26,cumulative_share_pct,99.94
 05_revenue_by_state,26,avg_order_value,239.16
 05_revenue_by_state,27,revenue_rank,27
@@ -496,7 +496,7 @@ query,row_number,column_name,value
 05_revenue_by_state,27,customers,44
 05_revenue_by_state,27,revenue,9948.97
 05_revenue_by_state,27,revenue_share_pct,0.06
-05_revenue_by_state,27,cumulative_share_pct,100.0
+05_revenue_by_state,27,cumulative_share_pct,100.00
 05_revenue_by_state,27,avg_order_value,221.09
 06_revenue_by_city,1,revenue_rank,1
 06_revenue_by_city,1,customer_city,sao paulo
@@ -543,7 +543,7 @@ query,row_number,column_name,value
 06_revenue_by_city,6,customer_state,RS
 06_revenue_by_city,6,orders,1370
 06_revenue_by_city,6,revenue,220135.79
-06_revenue_by_city,6,share_of_total_pct,1.4
+06_revenue_by_city,6,share_of_total_pct,1.40
 06_revenue_by_city,6,share_of_state_pct,25.08
 06_revenue_by_city,6,avg_order_value,160.68
 06_revenue_by_city,7,revenue_rank,7
@@ -560,7 +560,7 @@ query,row_number,column_name,value
 06_revenue_by_city,8,orders,1422
 06_revenue_by_city,8,revenue,211539.76
 06_revenue_by_city,8,share_of_total_pct,1.34
-06_revenue_by_city,8,share_of_state_pct,3.6
+06_revenue_by_city,8,share_of_state_pct,3.60
 06_revenue_by_city,8,avg_order_value,148.76
 06_revenue_by_city,9,revenue_rank,9
 06_revenue_by_city,9,customer_city,guarulhos
@@ -590,7 +590,7 @@ query,row_number,column_name,value
 06_revenue_by_city,12,customer_city,fortaleza
 06_revenue_by_city,12,customer_state,CE
 06_revenue_by_city,12,orders,647
-06_revenue_by_city,12,revenue,117984.0
+06_revenue_by_city,12,revenue,117984.00
 06_revenue_by_city,12,share_of_total_pct,0.75
 06_revenue_by_city,12,share_of_state_pct,42.97
 06_revenue_by_city,12,avg_order_value,182.36
@@ -608,14 +608,14 @@ query,row_number,column_name,value
 06_revenue_by_city,14,orders,706
 06_revenue_by_city,14,revenue,111670.21
 06_revenue_by_city,14,share_of_total_pct,0.71
-06_revenue_by_city,14,share_of_state_pct,1.9
+06_revenue_by_city,14,share_of_state_pct,1.90
 06_revenue_by_city,14,avg_order_value,158.17
 06_revenue_by_city,15,revenue_rank,15
 06_revenue_by_city,15,customer_city,recife
 06_revenue_by_city,15,customer_state,PE
 06_revenue_by_city,15,orders,610
 06_revenue_by_city,15,revenue,109421.82
-06_revenue_by_city,15,share_of_total_pct,0.7
+06_revenue_by_city,15,share_of_total_pct,0.70
 06_revenue_by_city,15,share_of_state_pct,34.07
 06_revenue_by_city,15,avg_order_value,179.38
 07_top_categories_by_revenue,1,revenue_rank,1
@@ -633,7 +633,7 @@ query,row_number,column_name,value
 07_top_categories_by_revenue,2,orders,5604
 07_top_categories_by_revenue,2,order_rank,7
 07_top_categories_by_revenue,2,items_sold,5970
-07_top_categories_by_revenue,2,avg_item_price,200.7
+07_top_categories_by_revenue,2,avg_item_price,200.70
 07_top_categories_by_revenue,3,revenue_rank,3
 07_top_categories_by_revenue,3,product_category,bed_bath_table
 07_top_categories_by_revenue,3,product_revenue,1035964.06
@@ -653,7 +653,7 @@ query,row_number,column_name,value
 07_top_categories_by_revenue,5,revenue_rank,5
 07_top_categories_by_revenue,5,product_category,computers_accessories
 07_top_categories_by_revenue,5,product_revenue,904322.02
-07_top_categories_by_revenue,5,revenue_share_pct,6.7
+07_top_categories_by_revenue,5,revenue_share_pct,6.70
 07_top_categories_by_revenue,5,orders,6654
 07_top_categories_by_revenue,5,order_rank,4
 07_top_categories_by_revenue,5,items_sold,7781
@@ -668,7 +668,7 @@ query,row_number,column_name,value
 07_top_categories_by_revenue,6,avg_item_price,87.67
 07_top_categories_by_revenue,7,revenue_rank,7
 07_top_categories_by_revenue,7,product_category,housewares
-07_top_categories_by_revenue,7,product_revenue,626825.8
+07_top_categories_by_revenue,7,product_revenue,626825.80
 07_top_categories_by_revenue,7,revenue_share_pct,4.65
 07_top_categories_by_revenue,7,orders,5847
 07_top_categories_by_revenue,7,order_rank,6
@@ -677,7 +677,7 @@ query,row_number,column_name,value
 07_top_categories_by_revenue,8,revenue_rank,8
 07_top_categories_by_revenue,8,product_category,cool_stuff
 07_top_categories_by_revenue,8,product_revenue,620770.49
-07_top_categories_by_revenue,8,revenue_share_pct,4.6
+07_top_categories_by_revenue,8,revenue_share_pct,4.60
 07_top_categories_by_revenue,8,orders,3616
 07_top_categories_by_revenue,8,order_rank,11
 07_top_categories_by_revenue,8,items_sold,3779
@@ -738,8 +738,8 @@ query,row_number,column_name,value
 08_top_categories_by_orders,6,orders,5847
 08_top_categories_by_orders,6,revenue_rank,7
 08_top_categories_by_orders,6,rank_gap,-1
-08_top_categories_by_orders,6,product_revenue,626825.8
-08_top_categories_by_orders,6,product_revenue_per_order,107.2
+08_top_categories_by_orders,6,product_revenue,626825.80
+08_top_categories_by_orders,6,product_revenue_per_order,107.20
 08_top_categories_by_orders,7,order_rank,7
 08_top_categories_by_orders,7,product_category,watches_gifts
 08_top_categories_by_orders,7,orders,5604
@@ -776,7 +776,7 @@ query,row_number,column_name,value
 09_top_products,1,units_sold,195
 09_top_products,1,sellers,1
 09_top_products,1,avg_price,327.62
-09_top_products,1,product_revenue,63885.0
+09_top_products,1,product_revenue,63885.00
 09_top_products,2,revenue_rank,2
 09_top_products,2,product_id,6cdd53843498f92890544667809f1595
 09_top_products,2,product_category,health_beauty
@@ -785,7 +785,7 @@ query,row_number,column_name,value
 09_top_products,2,units_sold,156
 09_top_products,2,sellers,1
 09_top_products,2,avg_price,350.83
-09_top_products,2,product_revenue,54730.2
+09_top_products,2,product_revenue,54730.20
 09_top_products,3,revenue_rank,3
 09_top_products,3,product_id,d6160fb7873f184099d9bc95e30376af
 09_top_products,3,product_category,computers
@@ -821,7 +821,7 @@ query,row_number,column_name,value
 09_top_products,6,units_sold,274
 09_top_products,6,sellers,1
 09_top_products,6,avg_price,149.94
-09_top_products,6,product_revenue,41082.6
+09_top_products,6,product_revenue,41082.60
 09_top_products,7,revenue_rank,7
 09_top_products,7,product_id,25c38557cf793876c5abdd5931f922db
 09_top_products,7,product_category,baby
@@ -839,7 +839,7 @@ query,row_number,column_name,value
 09_top_products,8,units_sold,63
 09_top_products,8,sellers,1
 09_top_products,8,avg_price,598.95
-09_top_products,8,product_revenue,37733.9
+09_top_products,8,product_revenue,37733.90
 09_top_products,9,revenue_rank,9
 09_top_products,9,product_id,53b36df67ebb7c41585e8d54d6772e08
 09_top_products,9,product_category,watches_gifts
@@ -857,7 +857,7 @@ query,row_number,column_name,value
 09_top_products,10,units_sold,527
 09_top_products,10,sellers,1
 09_top_products,10,avg_price,71.36
-09_top_products,10,product_revenue,37608.9
+09_top_products,10,product_revenue,37608.90
 10_category_pareto,1,abc_class,A (first 80 pct)
 10_category_pareto,1,categories,18
 10_category_pareto,1,category_share_pct,24.3
@@ -882,7 +882,7 @@ query,row_number,column_name,value
 11_aov_trend,2,orders,1718
 11_aov_trend,2,avg_order_value,165.09
 11_aov_trend,2,median_order_value,105.83
-11_aov_trend,2,aov_change,-9.0
+11_aov_trend,2,aov_change,-9.00
 11_aov_trend,3,order_year_month,2017-03
 11_aov_trend,3,orders,2617
 11_aov_trend,3,avg_order_value,162.65
@@ -890,7 +890,7 @@ query,row_number,column_name,value
 11_aov_trend,3,aov_change,-2.44
 11_aov_trend,4,order_year_month,2017-04
 11_aov_trend,4,orders,2377
-11_aov_trend,4,avg_order_value,170.8
+11_aov_trend,4,avg_order_value,170.80
 11_aov_trend,4,median_order_value,103.79
 11_aov_trend,4,aov_change,8.15
 11_aov_trend,5,order_year_month,2017-05
@@ -905,7 +905,7 @@ query,row_number,column_name,value
 11_aov_trend,6,aov_change,-4.19
 11_aov_trend,7,order_year_month,2017-07
 11_aov_trend,7,orders,3946
-11_aov_trend,7,avg_order_value,146.7
+11_aov_trend,7,avg_order_value,146.70
 11_aov_trend,7,median_order_value,102.03
 11_aov_trend,7,aov_change,-9.26
 11_aov_trend,8,order_year_month,2017-08
@@ -920,7 +920,7 @@ query,row_number,column_name,value
 11_aov_trend,9,aov_change,14.69
 11_aov_trend,10,order_year_month,2017-10
 11_aov_trend,10,orders,4547
-11_aov_trend,10,avg_order_value,168.2
+11_aov_trend,10,avg_order_value,168.20
 11_aov_trend,10,median_order_value,106.16
 11_aov_trend,10,aov_change,-1.47
 11_aov_trend,11,order_year_month,2017-11
@@ -942,17 +942,17 @@ query,row_number,column_name,value
 11_aov_trend,14,orders,6625
 11_aov_trend,14,avg_order_value,147.92
 11_aov_trend,14,median_order_value,102.96
-11_aov_trend,14,aov_change,-5.5
+11_aov_trend,14,aov_change,-5.50
 11_aov_trend,15,order_year_month,2018-03
 11_aov_trend,15,orders,7168
 11_aov_trend,15,avg_order_value,160.82
 11_aov_trend,15,median_order_value,107.12
-11_aov_trend,15,aov_change,12.9
+11_aov_trend,15,aov_change,12.90
 11_aov_trend,16,order_year_month,2018-04
 11_aov_trend,16,orders,6919
 11_aov_trend,16,avg_order_value,167.12
-11_aov_trend,16,median_order_value,109.5
-11_aov_trend,16,aov_change,6.3
+11_aov_trend,16,median_order_value,109.50
+11_aov_trend,16,aov_change,6.30
 11_aov_trend,17,order_year_month,2018-05
 11_aov_trend,17,orders,6833
 11_aov_trend,17,avg_order_value,167.68
@@ -971,7 +971,7 @@ query,row_number,column_name,value
 11_aov_trend,20,order_year_month,2018-08
 11_aov_trend,20,orders,6421
 11_aov_trend,20,avg_order_value,155.26
-11_aov_trend,20,median_order_value,100.9
+11_aov_trend,20,median_order_value,100.90
 11_aov_trend,20,aov_change,-11.58
 12_aov_by_basket_size,1,basket_size,1 item
 12_aov_by_basket_size,1,orders,88438
@@ -1003,22 +1003,22 @@ query,row_number,column_name,value
 12_aov_by_basket_size,4,mixed_basket_pct,28.0
 13_cohort_retention,1,cohort_month,2017-01
 13_cohort_retention,1,cohort_size,752
-13_cohort_retention,1,m1,0.4
+13_cohort_retention,1,m1,0.40
 13_cohort_retention,1,m2,0.27
 13_cohort_retention,1,m3,0.13
-13_cohort_retention,1,m4,0.4
+13_cohort_retention,1,m4,0.40
 13_cohort_retention,1,m5,0.13
-13_cohort_retention,1,m6,0.4
+13_cohort_retention,1,m6,0.40
 13_cohort_retention,1,m7,0.13
 13_cohort_retention,1,m8,0.13
-13_cohort_retention,1,m9,0.0
-13_cohort_retention,1,m10,0.4
+13_cohort_retention,1,m9,0.00
+13_cohort_retention,1,m10,0.40
 13_cohort_retention,1,m11,0.13
 13_cohort_retention,1,m12,0.66
 13_cohort_retention,2,cohort_month,2017-02
 13_cohort_retention,2,cohort_size,1690
 13_cohort_retention,2,m1,0.24
-13_cohort_retention,2,m2,0.3
+13_cohort_retention,2,m2,0.30
 13_cohort_retention,2,m3,0.12
 13_cohort_retention,2,m4,0.41
 13_cohort_retention,2,m5,0.12
@@ -1027,7 +1027,7 @@ query,row_number,column_name,value
 13_cohort_retention,2,m8,0.12
 13_cohort_retention,2,m9,0.18
 13_cohort_retention,2,m10,0.12
-13_cohort_retention,2,m11,0.3
+13_cohort_retention,2,m11,0.30
 13_cohort_retention,2,m12,0.12
 13_cohort_retention,3,cohort_month,2017-03
 13_cohort_retention,3,cohort_size,2571
@@ -1045,14 +1045,14 @@ query,row_number,column_name,value
 13_cohort_retention,3,m12,0.23
 13_cohort_retention,4,cohort_month,2017-04
 13_cohort_retention,4,cohort_size,2325
-13_cohort_retention,4,m1,0.6
+13_cohort_retention,4,m1,0.60
 13_cohort_retention,4,m2,0.22
 13_cohort_retention,4,m3,0.17
-13_cohort_retention,4,m4,0.3
+13_cohort_retention,4,m4,0.30
 13_cohort_retention,4,m5,0.26
 13_cohort_retention,4,m6,0.34
-13_cohort_retention,4,m7,0.3
-13_cohort_retention,4,m8,0.3
+13_cohort_retention,4,m7,0.30
+13_cohort_retention,4,m8,0.30
 13_cohort_retention,4,m9,0.17
 13_cohort_retention,4,m10,0.26
 13_cohort_retention,4,m11,0.09
@@ -1061,7 +1061,7 @@ query,row_number,column_name,value
 13_cohort_retention,5,cohort_size,3541
 13_cohort_retention,5,m1,0.48
 13_cohort_retention,5,m2,0.48
-13_cohort_retention,5,m3,0.4
+13_cohort_retention,5,m3,0.40
 13_cohort_retention,5,m4,0.31
 13_cohort_retention,5,m5,0.34
 13_cohort_retention,5,m6,0.42
@@ -1093,7 +1093,7 @@ query,row_number,column_name,value
 13_cohort_retention,7,m4,0.29
 13_cohort_retention,7,m5,0.21
 13_cohort_retention,7,m6,0.31
-13_cohort_retention,7,m7,0.1
+13_cohort_retention,7,m7,0.10
 13_cohort_retention,7,m8,0.18
 13_cohort_retention,7,m9,0.26
 13_cohort_retention,7,m10,0.21
@@ -1133,12 +1133,12 @@ query,row_number,column_name,value
 13_cohort_retention,10,m2,0.25
 13_cohort_retention,10,m3,0.09
 13_cohort_retention,10,m4,0.23
-13_cohort_retention,10,m5,0.2
-13_cohort_retention,10,m6,0.2
+13_cohort_retention,10,m5,0.20
+13_cohort_retention,10,m6,0.20
 13_cohort_retention,10,m7,0.36
 13_cohort_retention,10,m8,0.27
-13_cohort_retention,10,m9,0.2
-13_cohort_retention,10,m10,0.2
+13_cohort_retention,10,m9,0.20
+13_cohort_retention,10,m10,0.20
 13_cohort_retention,10,m11,
 13_cohort_retention,10,m12,
 13_cohort_retention,11,cohort_month,2017-11
@@ -1161,7 +1161,7 @@ query,row_number,column_name,value
 13_cohort_retention,12,m2,0.28
 13_cohort_retention,12,m3,0.35
 13_cohort_retention,12,m4,0.26
-13_cohort_retention,12,m5,0.2
+13_cohort_retention,12,m5,0.20
 13_cohort_retention,12,m6,0.17
 13_cohort_retention,12,m7,0.04
 13_cohort_retention,12,m8,0.22
@@ -1187,10 +1187,10 @@ query,row_number,column_name,value
 13_cohort_retention,14,cohort_size,6357
 13_cohort_retention,14,m1,0.36
 13_cohort_retention,14,m2,0.39
-13_cohort_retention,14,m3,0.3
+13_cohort_retention,14,m3,0.30
 13_cohort_retention,14,m4,0.27
 13_cohort_retention,14,m5,0.22
-13_cohort_retention,14,m6,0.2
+13_cohort_retention,14,m6,0.20
 13_cohort_retention,14,m7,
 13_cohort_retention,14,m8,
 13_cohort_retention,14,m9,
@@ -1199,8 +1199,8 @@ query,row_number,column_name,value
 13_cohort_retention,14,m12,
 13_cohort_retention,15,cohort_month,2018-03
 13_cohort_retention,15,cohort_size,6931
-13_cohort_retention,15,m1,0.4
-13_cohort_retention,15,m2,0.3
+13_cohort_retention,15,m1,0.40
+13_cohort_retention,15,m2,0.30
 13_cohort_retention,15,m3,0.29
 13_cohort_retention,15,m4,0.13
 13_cohort_retention,15,m5,0.12
@@ -1229,7 +1229,7 @@ query,row_number,column_name,value
 13_cohort_retention,17,cohort_size,6586
 13_cohort_retention,17,m1,0.52
 13_cohort_retention,17,m2,0.26
-13_cohort_retention,17,m3,0.2
+13_cohort_retention,17,m3,0.20
 13_cohort_retention,17,m4,
 13_cohort_retention,17,m5,
 13_cohort_retention,17,m6,
@@ -1326,47 +1326,47 @@ query,row_number,column_name,value
 16_rfm_segmentation,1,segment,New High-Value
 16_rfm_segmentation,1,customers,14642
 16_rfm_segmentation,1,customer_share_pct,15.41
-16_rfm_segmentation,1,avg_recency_days,141.0
-16_rfm_segmentation,1,avg_orders,1.0
+16_rfm_segmentation,1,avg_recency_days,141
+16_rfm_segmentation,1,avg_orders,1.00
 16_rfm_segmentation,1,avg_revenue,303.08
 16_rfm_segmentation,1,revenue,4437684.85
-16_rfm_segmentation,1,revenue_share_pct,28.2
+16_rfm_segmentation,1,revenue_share_pct,28.20
 16_rfm_segmentation,2,segment,Lapsed High-Value
 16_rfm_segmentation,2,customers,13995
 16_rfm_segmentation,2,customer_share_pct,14.73
-16_rfm_segmentation,2,avg_recency_days,444.0
-16_rfm_segmentation,2,avg_orders,1.0
+16_rfm_segmentation,2,avg_recency_days,444
+16_rfm_segmentation,2,avg_orders,1.00
 16_rfm_segmentation,2,avg_revenue,309.25
 16_rfm_segmentation,2,revenue,4327964.49
-16_rfm_segmentation,2,revenue_share_pct,27.5
+16_rfm_segmentation,2,revenue_share_pct,27.50
 16_rfm_segmentation,3,segment,Cooling One-Time
 16_rfm_segmentation,3,customers,18376
 16_rfm_segmentation,3,customer_share_pct,19.35
-16_rfm_segmentation,3,avg_recency_days,269.0
-16_rfm_segmentation,3,avg_orders,1.0
+16_rfm_segmentation,3,avg_recency_days,269
+16_rfm_segmentation,3,avg_orders,1.00
 16_rfm_segmentation,3,avg_revenue,152.07
 16_rfm_segmentation,3,revenue,2794449.02
 16_rfm_segmentation,3,revenue_share_pct,17.75
 16_rfm_segmentation,4,segment,Lapsed Low-Value
 16_rfm_segmentation,4,customers,22972
 16_rfm_segmentation,4,customer_share_pct,24.18
-16_rfm_segmentation,4,avg_recency_days,445.0
-16_rfm_segmentation,4,avg_orders,1.0
-16_rfm_segmentation,4,avg_revenue,72.8
+16_rfm_segmentation,4,avg_recency_days,445
+16_rfm_segmentation,4,avg_orders,1.00
+16_rfm_segmentation,4,avg_revenue,72.80
 16_rfm_segmentation,4,revenue,1672399.16
 16_rfm_segmentation,4,revenue_share_pct,10.63
 16_rfm_segmentation,5,segment,New Low-Value
 16_rfm_segmentation,5,customers,22117
 16_rfm_segmentation,5,customer_share_pct,23.28
-16_rfm_segmentation,5,avg_recency_days,139.0
-16_rfm_segmentation,5,avg_orders,1.0
+16_rfm_segmentation,5,avg_recency_days,139
+16_rfm_segmentation,5,avg_orders,1.00
 16_rfm_segmentation,5,avg_revenue,73.07
 16_rfm_segmentation,5,revenue,1616105.37
 16_rfm_segmentation,5,revenue_share_pct,10.27
 16_rfm_segmentation,6,segment,Champions
 16_rfm_segmentation,6,customers,1237
-16_rfm_segmentation,6,customer_share_pct,1.3
-16_rfm_segmentation,6,avg_recency_days,137.0
+16_rfm_segmentation,6,customer_share_pct,1.30
+16_rfm_segmentation,6,avg_recency_days,137
 16_rfm_segmentation,6,avg_orders,2.16
 16_rfm_segmentation,6,avg_revenue,321.78
 16_rfm_segmentation,6,revenue,398037.14
@@ -1374,7 +1374,7 @@ query,row_number,column_name,value
 16_rfm_segmentation,7,segment,At-Risk Repeat
 16_rfm_segmentation,7,customers,1029
 16_rfm_segmentation,7,customer_share_pct,1.08
-16_rfm_segmentation,7,avg_recency_days,432.0
+16_rfm_segmentation,7,avg_recency_days,432
 16_rfm_segmentation,7,avg_orders,2.08
 16_rfm_segmentation,7,avg_revenue,293.44
 16_rfm_segmentation,7,revenue,301952.87
@@ -1382,7 +1382,7 @@ query,row_number,column_name,value
 16_rfm_segmentation,8,segment,Loyal
 16_rfm_segmentation,8,customers,622
 16_rfm_segmentation,8,customer_share_pct,0.65
-16_rfm_segmentation,8,avg_recency_days,267.0
+16_rfm_segmentation,8,avg_recency_days,267
 16_rfm_segmentation,8,avg_orders,2.09
 16_rfm_segmentation,8,avg_revenue,306.34
 16_rfm_segmentation,8,revenue,190544.11
@@ -1392,7 +1392,7 @@ query,row_number,column_name,value
 17_delivery_by_state,1,delivered_orders,397
 17_delivery_by_state,1,late_orders,85
 17_delivery_by_state,1,late_pct,21.41
-17_delivery_by_state,1,share_of_all_late_pct,1.3
+17_delivery_by_state,1,share_of_all_late_pct,1.30
 17_delivery_by_state,1,avg_delivery_days,24.5
 17_delivery_by_state,1,avg_review_score,3.85
 17_delivery_by_state,2,late_rank,2
@@ -1431,10 +1431,10 @@ query,row_number,column_name,value
 17_delivery_by_state,6,customer_state,RR
 17_delivery_by_state,6,delivered_orders,41
 17_delivery_by_state,6,late_orders,5
-17_delivery_by_state,6,late_pct,12.2
+17_delivery_by_state,6,late_pct,12.20
 17_delivery_by_state,6,share_of_all_late_pct,0.08
 17_delivery_by_state,6,avg_delivery_days,29.4
-17_delivery_by_state,6,avg_review_score,3.9
+17_delivery_by_state,6,avg_review_score,3.90
 17_delivery_by_state,7,late_rank,7
 17_delivery_by_state,7,customer_state,BA
 17_delivery_by_state,7,delivered_orders,3256
@@ -1487,7 +1487,7 @@ query,row_number,column_name,value
 17_delivery_by_state,13,customer_state,MS
 17_delivery_by_state,13,delivered_orders,701
 17_delivery_by_state,13,late_orders,68
-17_delivery_by_state,13,late_pct,9.7
+17_delivery_by_state,13,late_pct,9.70
 17_delivery_by_state,13,share_of_all_late_pct,1.04
 17_delivery_by_state,13,avg_delivery_days,15.6
 17_delivery_by_state,13,avg_review_score,4.16
@@ -1495,7 +1495,7 @@ query,row_number,column_name,value
 17_delivery_by_state,14,customer_state,PE
 17_delivery_by_state,14,delivered_orders,1593
 17_delivery_by_state,14,late_orders,153
-17_delivery_by_state,14,late_pct,9.6
+17_delivery_by_state,14,late_pct,9.60
 17_delivery_by_state,14,share_of_all_late_pct,2.34
 17_delivery_by_state,14,avg_delivery_days,18.4
 17_delivery_by_state,14,avg_review_score,4.08
@@ -1607,12 +1607,12 @@ query,row_number,column_name,value
 18_delivery_trend,1,delivered_orders,750
 18_delivery_trend,1,avg_delivery_days,12.6
 18_delivery_trend,1,late_pct,2.93
-18_delivery_trend,1,avg_review_score,4.2
+18_delivery_trend,1,avg_review_score,4.20
 18_delivery_trend,2,order_year_month,2017-02
 18_delivery_trend,2,delivered_orders,1653
 18_delivery_trend,2,avg_delivery_days,13.2
 18_delivery_trend,2,late_pct,2.96
-18_delivery_trend,2,avg_review_score,4.2
+18_delivery_trend,2,avg_review_score,4.20
 18_delivery_trend,3,order_year_month,2017-03
 18_delivery_trend,3,delivered_orders,2546
 18_delivery_trend,3,avg_delivery_days,13.0
@@ -1652,11 +1652,11 @@ query,row_number,column_name,value
 18_delivery_trend,10,delivered_orders,4478
 18_delivery_trend,10,avg_delivery_days,11.9
 18_delivery_trend,10,late_pct,4.18
-18_delivery_trend,10,avg_review_score,4.2
+18_delivery_trend,10,avg_review_score,4.20
 18_delivery_trend,11,order_year_month,2017-11
 18_delivery_trend,11,delivered_orders,7288
 18_delivery_trend,11,avg_delivery_days,15.2
-18_delivery_trend,11,late_pct,12.4
+18_delivery_trend,11,late_pct,12.40
 18_delivery_trend,11,avg_review_score,3.99
 18_delivery_trend,12,order_year_month,2017-12
 18_delivery_trend,12,delivered_orders,5513
@@ -1666,7 +1666,7 @@ query,row_number,column_name,value
 18_delivery_trend,13,order_year_month,2018-01
 18_delivery_trend,13,delivered_orders,7069
 18_delivery_trend,13,avg_delivery_days,14.1
-18_delivery_trend,13,late_pct,5.7
+18_delivery_trend,13,late_pct,5.70
 18_delivery_trend,13,avg_review_score,4.11
 18_delivery_trend,14,order_year_month,2018-02
 18_delivery_trend,14,delivered_orders,6555
@@ -1681,7 +1681,7 @@ query,row_number,column_name,value
 18_delivery_trend,16,order_year_month,2018-04
 18_delivery_trend,16,delivered_orders,6798
 18_delivery_trend,16,avg_delivery_days,11.5
-18_delivery_trend,16,late_pct,4.5
+18_delivery_trend,16,late_pct,4.50
 18_delivery_trend,16,avg_review_score,4.21
 18_delivery_trend,17,order_year_month,2018-05
 18_delivery_trend,17,delivered_orders,6749
@@ -1720,13 +1720,13 @@ query,row_number,column_name,value
 20_payment_mix,1,orders_as_main_method,74076
 20_payment_mix,1,avg_order_value,166.64
 20_payment_mix,2,payment_type,boleto
-20_payment_mix,2,payment_value,2826802.3
+20_payment_mix,2,payment_value,2826802.30
 20_payment_mix,2,value_share_pct,17.96
 20_payment_mix,2,orders_using_method,19539
 20_payment_mix,2,orders_as_main_method,19539
 20_payment_mix,2,avg_order_value,144.67
 20_payment_mix,3,payment_type,voucher
-20_payment_mix,3,payment_value,349874.4
+20_payment_mix,3,payment_value,349874.40
 20_payment_mix,3,value_share_pct,2.22
 20_payment_mix,3,orders_using_method,3745
 20_payment_mix,3,orders_as_main_method,3077
@@ -1741,7 +1741,7 @@ query,row_number,column_name,value
 21_installments_vs_aov,1,orders,25029
 21_installments_vs_aov,1,order_share_pct,33.1
 21_installments_vs_aov,1,revenue_share_pct,20.2
-21_installments_vs_aov,1,avg_order_value,101.3
+21_installments_vs_aov,1,avg_order_value,101.30
 21_installments_vs_aov,2,installment_plan,2. 2-3 installments
 21_installments_vs_aov,2,orders,22549
 21_installments_vs_aov,2,order_share_pct,29.8
@@ -1772,7 +1772,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,1,share_of_all_negative_pct,51.9
 22_reviews_by_delay,2,arrival,2. 1-7 days early
 22_reviews_by_delay,2,reviews,17234
-22_reviews_by_delay,2,avg_review_score,4.2
+22_reviews_by_delay,2,avg_review_score,4.20
 22_reviews_by_delay,2,positive_pct,79.9
 22_reviews_by_delay,2,neutral_pct,9.9
 22_reviews_by_delay,2,negative_pct,10.2
@@ -1796,7 +1796,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,4,share_of_all_negative_pct,4.8
 22_reviews_by_delay,5,arrival,5. 4-7 days late
 22_reviews_by_delay,5,reviews,1748
-22_reviews_by_delay,5,avg_review_score,2.1
+22_reviews_by_delay,5,avg_review_score,2.10
 22_reviews_by_delay,5,positive_pct,22.5
 22_reviews_by_delay,5,neutral_pct,9.8
 22_reviews_by_delay,5,negative_pct,67.7
@@ -1804,7 +1804,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,5,share_of_all_negative_pct,9.6
 22_reviews_by_delay,6,arrival,6. More than 7 days late
 22_reviews_by_delay,6,reviews,2781
-22_reviews_by_delay,6,avg_review_score,1.7
+22_reviews_by_delay,6,avg_review_score,1.70
 22_reviews_by_delay,6,positive_pct,11.7
 22_reviews_by_delay,6,neutral_pct,9.0
 22_reviews_by_delay,6,negative_pct,79.3
@@ -1822,19 +1822,19 @@ query,row_number,column_name,value
 24_category_reviews,1,list,Best
 24_category_reviews,1,product_category,books_general_interest
 24_category_reviews,1,reviews,501
-24_category_reviews,1,avg_review_score,4.5
+24_category_reviews,1,avg_review_score,4.50
 24_category_reviews,1,negative_pct,7.2
 24_category_reviews,1,late_pct,6.3
 24_category_reviews,2,list,Best
 24_category_reviews,2,product_category,books_technical
 24_category_reviews,2,reviews,257
-24_category_reviews,2,avg_review_score,4.4
+24_category_reviews,2,avg_review_score,4.40
 24_category_reviews,2,negative_pct,10.1
 24_category_reviews,2,late_pct,8.2
 24_category_reviews,3,list,Best
 24_category_reviews,3,product_category,food_drink
 24_category_reviews,3,reviews,225
-24_category_reviews,3,avg_review_score,4.4
+24_category_reviews,3,avg_review_score,4.40
 24_category_reviews,3,negative_pct,5.3
 24_category_reviews,3,late_pct,3.6
 24_category_reviews,4,list,Best
@@ -1902,12 +1902,12 @@ query,row_number,column_name,value
 25_new_vs_returning,4,returning_orders,52
 25_new_vs_returning,4,returning_order_pct,2.19
 25_new_vs_returning,4,new_revenue,397962.58
-25_new_vs_returning,4,returning_revenue,8025.8
+25_new_vs_returning,4,returning_revenue,8025.80
 25_new_vs_returning,5,order_year_month,2017-05
 25_new_vs_returning,5,new_customer_orders,3541
 25_new_vs_returning,5,returning_orders,99
 25_new_vs_returning,5,returning_order_pct,2.72
-25_new_vs_returning,5,new_revenue,567102.5
+25_new_vs_returning,5,new_revenue,567102.50
 25_new_vs_returning,5,returning_revenue,15823.66
 25_new_vs_returning,6,order_year_month,2017-06
 25_new_vs_returning,6,new_customer_orders,3102
@@ -1930,7 +1930,7 @@ query,row_number,column_name,value
 25_new_vs_returning,9,order_year_month,2017-09
 25_new_vs_returning,9,new_customer_orders,4075
 25_new_vs_returning,9,returning_orders,152
-25_new_vs_returning,9,returning_order_pct,3.6
+25_new_vs_returning,9,returning_order_pct,3.60
 25_new_vs_returning,9,new_revenue,694259.44
 25_new_vs_returning,9,returning_revenue,22935.78
 25_new_vs_returning,10,order_year_month,2017-10
@@ -1996,7 +1996,7 @@ query,row_number,column_name,value
 25_new_vs_returning,20,order_year_month,2018-08
 25_new_vs_returning,20,new_customer_orders,6209
 25_new_vs_returning,20,returning_orders,212
-25_new_vs_returning,20,returning_order_pct,3.3
+25_new_vs_returning,20,returning_order_pct,3.30
 25_new_vs_returning,20,new_revenue,965164.38
 25_new_vs_returning,20,returning_revenue,31731.77
 26_order_status_breakdown,1,order_status,delivered
@@ -2015,7 +2015,7 @@ query,row_number,column_name,value
 26_order_status_breakdown,3,outcome,Failed
 26_order_status_breakdown,3,orders,625
 26_order_status_breakdown,3,order_share_pct,0.63
-26_order_status_breakdown,3,payment_value,143255.6
+26_order_status_breakdown,3,payment_value,143255.60
 26_order_status_breakdown,3,avg_order_value,230.31
 26_order_status_breakdown,4,order_status,unavailable
 26_order_status_breakdown,4,outcome,Failed
@@ -2032,19 +2032,19 @@ query,row_number,column_name,value
 26_order_status_breakdown,6,order_status,processing
 26_order_status_breakdown,6,outcome,Not delivered yet
 26_order_status_breakdown,6,orders,301
-26_order_status_breakdown,6,order_share_pct,0.3
+26_order_status_breakdown,6,order_share_pct,0.30
 26_order_status_breakdown,6,payment_value,69394.11
 26_order_status_breakdown,6,avg_order_value,230.55
 26_order_status_breakdown,7,order_status,created
 26_order_status_breakdown,7,outcome,Not delivered yet
 26_order_status_breakdown,7,orders,5
 26_order_status_breakdown,7,order_share_pct,0.01
-26_order_status_breakdown,7,payment_value,688.1
+26_order_status_breakdown,7,payment_value,688.10
 26_order_status_breakdown,7,avg_order_value,137.62
 26_order_status_breakdown,8,order_status,approved
 26_order_status_breakdown,8,outcome,Not delivered yet
 26_order_status_breakdown,8,orders,2
-26_order_status_breakdown,8,order_share_pct,0.0
+26_order_status_breakdown,8,order_share_pct,0.00
 26_order_status_breakdown,8,payment_value,241.08
 26_order_status_breakdown,8,avg_order_value,120.54
 27_failure_trend,1,order_year_month,2017-01
@@ -2064,7 +2064,7 @@ query,row_number,column_name,value
 27_failure_trend,3,canceled,33
 27_failure_trend,3,unavailable,32
 27_failure_trend,3,failure_pct,2.42
-27_failure_trend,3,lost_revenue,24207.2
+27_failure_trend,3,lost_revenue,24207.20
 27_failure_trend,4,order_year_month,2017-04
 27_failure_trend,4,all_orders,2404
 27_failure_trend,4,canceled,18
@@ -2106,12 +2106,12 @@ query,row_number,column_name,value
 27_failure_trend,10,canceled,26
 27_failure_trend,10,unavailable,58
 27_failure_trend,10,failure_pct,1.81
-27_failure_trend,10,lost_revenue,14892.6
+27_failure_trend,10,lost_revenue,14892.60
 27_failure_trend,11,order_year_month,2017-11
 27_failure_trend,11,all_orders,7544
 27_failure_trend,11,canceled,37
 27_failure_trend,11,unavailable,84
-27_failure_trend,11,failure_pct,1.6
+27_failure_trend,11,failure_pct,1.60
 27_failure_trend,11,lost_revenue,22243.57
 27_failure_trend,12,order_year_month,2017-12
 27_failure_trend,12,all_orders,5673
@@ -2135,7 +2135,7 @@ query,row_number,column_name,value
 27_failure_trend,15,all_orders,7211
 27_failure_trend,15,canceled,26
 27_failure_trend,15,unavailable,17
-27_failure_trend,15,failure_pct,0.6
+27_failure_trend,15,failure_pct,0.60
 27_failure_trend,15,lost_revenue,6915.38
 27_failure_trend,16,order_year_month,2018-04
 27_failure_trend,16,all_orders,6939
@@ -2165,7 +2165,7 @@ query,row_number,column_name,value
 27_failure_trend,20,all_orders,6512
 27_failure_trend,20,canceled,84
 27_failure_trend,20,unavailable,7
-27_failure_trend,20,failure_pct,1.4
+27_failure_trend,20,failure_pct,1.40
 27_failure_trend,20,lost_revenue,25529.17
 28_freight_vs_distance,1,distance_band,1. Under 100 km
 28_freight_vs_distance,1,items,20775
@@ -2195,7 +2195,7 @@ query,row_number,column_name,value
 28_freight_vs_distance,4,items,11238
 28_freight_vs_distance,4,item_share_pct,10.1
 28_freight_vs_distance,4,avg_price,151.46
-28_freight_vs_distance,4,avg_freight,29.2
+28_freight_vs_distance,4,avg_freight,29.20
 28_freight_vs_distance,4,freight_pct_of_price,19.3
 28_freight_vs_distance,4,avg_delivery_days,17.9
 28_freight_vs_distance,4,late_pct,9.4
@@ -2248,8 +2248,8 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,2,seller_id,f7ba60f8c3f99e7ee4042fdef03b70c4
 30_seller_risk_scorecard,2,seller_state,SP
 30_seller_risk_scorecard,2,orders,219
-30_seller_risk_scorecard,2,product_revenue,68395.0
-30_seller_risk_scorecard,2,cumulative_share_pct,1.9
+30_seller_risk_scorecard,2,product_revenue,68395.00
+30_seller_risk_scorecard,2,cumulative_share_pct,1.90
 30_seller_risk_scorecard,2,avg_review_score,4.21
 30_seller_risk_scorecard,2,late_pct,13.8
 30_seller_risk_scorecard,2,avg_dispatch_days,2.6
@@ -2270,7 +2270,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,4,orders,202
 30_seller_risk_scorecard,4,product_revenue,42628.61
 30_seller_risk_scorecard,4,cumulative_share_pct,2.56
-30_seller_risk_scorecard,4,avg_review_score,2.7
+30_seller_risk_scorecard,4,avg_review_score,2.70
 30_seller_risk_scorecard,4,late_pct,11.2
 30_seller_risk_scorecard,4,avg_dispatch_days,11.2
 30_seller_risk_scorecard,4,risk_reason,Low reviews
@@ -2278,7 +2278,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,5,seller_id,712e6ed8aa4aa1fa65dab41fed5737e4
 30_seller_risk_scorecard,5,seller_state,SC
 30_seller_risk_scorecard,5,orders,79
-30_seller_risk_scorecard,5,product_revenue,39815.0
+30_seller_risk_scorecard,5,product_revenue,39815.00
 30_seller_risk_scorecard,5,cumulative_share_pct,2.86
 30_seller_risk_scorecard,5,avg_review_score,3.38
 30_seller_risk_scorecard,5,late_pct,20.8
@@ -2338,7 +2338,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,11,seller_id,cd68562d3f44870c08922d380acae552
 30_seller_risk_scorecard,11,seller_state,SP
 30_seller_risk_scorecard,11,orders,124
-30_seller_risk_scorecard,11,product_revenue,18370.7
+30_seller_risk_scorecard,11,product_revenue,18370.70
 30_seller_risk_scorecard,11,cumulative_share_pct,4.05
 30_seller_risk_scorecard,11,avg_review_score,3.97
 30_seller_risk_scorecard,11,late_pct,15.6
@@ -2348,7 +2348,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,12,seller_id,abe42c5d03695b4257b5c6cbf4e6784e
 30_seller_risk_scorecard,12,seller_state,RJ
 30_seller_risk_scorecard,12,orders,50
-30_seller_risk_scorecard,12,product_revenue,17159.0
+30_seller_risk_scorecard,12,product_revenue,17159.00
 30_seller_risk_scorecard,12,cumulative_share_pct,4.18
 30_seller_risk_scorecard,12,avg_review_score,3.92
 30_seller_risk_scorecard,12,late_pct,16.3
@@ -2368,7 +2368,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,14,seller_id,6039e27294dc75811c0d8a39069f52c0
 30_seller_risk_scorecard,14,seller_state,SP
 30_seller_risk_scorecard,14,orders,64
-30_seller_risk_scorecard,14,product_revenue,13670.7
+30_seller_risk_scorecard,14,product_revenue,13670.70
 30_seller_risk_scorecard,14,cumulative_share_pct,4.38
 30_seller_risk_scorecard,14,avg_review_score,3.69
 30_seller_risk_scorecard,14,late_pct,17.5
@@ -2398,7 +2398,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,17,seller_id,431af27f296bc6519d890aa5a05fdb11
 30_seller_risk_scorecard,17,seller_state,SP
 30_seller_risk_scorecard,17,orders,117
-30_seller_risk_scorecard,17,product_revenue,13109.5
+30_seller_risk_scorecard,17,product_revenue,13109.50
 30_seller_risk_scorecard,17,cumulative_share_pct,4.68
 30_seller_risk_scorecard,17,avg_review_score,3.78
 30_seller_risk_scorecard,17,late_pct,13.8
@@ -2418,7 +2418,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,19,seller_id,adbc26658d6c7b4b6219f9d934598091
 30_seller_risk_scorecard,19,seller_state,PR
 30_seller_risk_scorecard,19,orders,88
-30_seller_risk_scorecard,19,product_revenue,11806.4
+30_seller_risk_scorecard,19,product_revenue,11806.40
 30_seller_risk_scorecard,19,cumulative_share_pct,4.86
 30_seller_risk_scorecard,19,avg_review_score,4.13
 30_seller_risk_scorecard,19,late_pct,13.6
@@ -2428,9 +2428,9 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,20,seller_id,54965bbe3e4f07ae045b90b0b8541f52
 30_seller_risk_scorecard,20,seller_state,PR
 30_seller_risk_scorecard,20,orders,78
-30_seller_risk_scorecard,20,product_revenue,10961.3
+30_seller_risk_scorecard,20,product_revenue,10961.30
 30_seller_risk_scorecard,20,cumulative_share_pct,4.94
-30_seller_risk_scorecard,20,avg_review_score,3.0
+30_seller_risk_scorecard,20,avg_review_score,3.00
 30_seller_risk_scorecard,20,late_pct,30.1
 30_seller_risk_scorecard,20,avg_dispatch_days,15.3
 30_seller_risk_scorecard,20,risk_reason,Low reviews and late
@@ -2449,7 +2449,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,22,seller_state,SP
 30_seller_risk_scorecard,22,orders,50
 30_seller_risk_scorecard,22,product_revenue,10309.42
-30_seller_risk_scorecard,22,cumulative_share_pct,5.1
+30_seller_risk_scorecard,22,cumulative_share_pct,5.10
 30_seller_risk_scorecard,22,avg_review_score,3.78
 30_seller_risk_scorecard,22,late_pct,18.0
 30_seller_risk_scorecard,22,avg_dispatch_days,3.9
@@ -2468,7 +2468,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,24,seller_id,a49928bcdf77c55c6d6e05e09a9b4ca5
 30_seller_risk_scorecard,24,seller_state,SP
 30_seller_risk_scorecard,24,orders,98
-30_seller_risk_scorecard,24,product_revenue,8816.7
+30_seller_risk_scorecard,24,product_revenue,8816.70
 30_seller_risk_scorecard,24,cumulative_share_pct,5.24
 30_seller_risk_scorecard,24,avg_review_score,3.01
 30_seller_risk_scorecard,24,late_pct,21.9
@@ -2479,7 +2479,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,25,seller_state,SP
 30_seller_risk_scorecard,25,orders,119
 30_seller_risk_scorecard,25,product_revenue,8631.03
-30_seller_risk_scorecard,25,cumulative_share_pct,5.3
+30_seller_risk_scorecard,25,cumulative_share_pct,5.30
 30_seller_risk_scorecard,25,avg_review_score,3.48
 30_seller_risk_scorecard,25,late_pct,5.5
 30_seller_risk_scorecard,25,avg_dispatch_days,3.8
@@ -2528,7 +2528,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,30,seller_id,2a261b5b644fa05f4f2700eb93544f2c
 30_seller_risk_scorecard,30,seller_state,SP
 30_seller_risk_scorecard,30,orders,51
-30_seller_risk_scorecard,30,product_revenue,5355.0
+30_seller_risk_scorecard,30,product_revenue,5355.00
 30_seller_risk_scorecard,30,cumulative_share_pct,5.56
 30_seller_risk_scorecard,30,avg_review_score,3.84
 30_seller_risk_scorecard,30,late_pct,15.7
@@ -2590,7 +2590,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,36,orders,91
 30_seller_risk_scorecard,36,product_revenue,4147.29
 30_seller_risk_scorecard,36,cumulative_share_pct,5.76
-30_seller_risk_scorecard,36,avg_review_score,3.8
+30_seller_risk_scorecard,36,avg_review_score,3.80
 30_seller_risk_scorecard,36,late_pct,14.1
 30_seller_risk_scorecard,36,avg_dispatch_days,3.9
 30_seller_risk_scorecard,36,risk_reason,Late
@@ -2608,7 +2608,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,38,seller_id,50c9975695009e5e6473912e83a6d1da
 30_seller_risk_scorecard,38,seller_state,MG
 30_seller_risk_scorecard,38,orders,50
-30_seller_risk_scorecard,38,product_revenue,3964.4
+30_seller_risk_scorecard,38,product_revenue,3964.40
 30_seller_risk_scorecard,38,cumulative_share_pct,5.81
 30_seller_risk_scorecard,38,avg_review_score,3.94
 30_seller_risk_scorecard,38,late_pct,14.0
@@ -2639,7 +2639,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,41,seller_state,SP
 30_seller_risk_scorecard,41,orders,50
 30_seller_risk_scorecard,41,product_revenue,3739.16
-30_seller_risk_scorecard,41,cumulative_share_pct,5.9
+30_seller_risk_scorecard,41,cumulative_share_pct,5.90
 30_seller_risk_scorecard,41,avg_review_score,3.14
 30_seller_risk_scorecard,41,late_pct,16.7
 30_seller_risk_scorecard,41,avg_dispatch_days,2.0
@@ -2648,7 +2648,7 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,42,seller_id,2a1348e9addc1af5aaa619b1a3679d6b
 30_seller_risk_scorecard,42,seller_state,MG
 30_seller_risk_scorecard,42,orders,51
-30_seller_risk_scorecard,42,product_revenue,2793.1
+30_seller_risk_scorecard,42,product_revenue,2793.10
 30_seller_risk_scorecard,42,cumulative_share_pct,5.92
 30_seller_risk_scorecard,42,avg_review_score,3.16
 30_seller_risk_scorecard,42,late_pct,27.1
@@ -2658,9 +2658,9 @@ query,row_number,column_name,value
 30_seller_risk_scorecard,43,seller_id,002100f778ceb8431b7a1020ff7ab48f
 30_seller_risk_scorecard,43,seller_state,SP
 30_seller_risk_scorecard,43,orders,51
-30_seller_risk_scorecard,43,product_revenue,1234.5
+30_seller_risk_scorecard,43,product_revenue,1234.50
 30_seller_risk_scorecard,43,cumulative_share_pct,5.93
-30_seller_risk_scorecard,43,avg_review_score,3.9
+30_seller_risk_scorecard,43,avg_review_score,3.90
 30_seller_risk_scorecard,43,late_pct,18.0
 30_seller_risk_scorecard,43,avg_dispatch_days,4.4
 30_seller_risk_scorecard,43,risk_reason,Late

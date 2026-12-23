@@ -1,5 +1,5 @@
 payment_type,payment_value,value_share_pct,orders_using_method,orders_as_main_method,avg_order_value
 credit_card,12350042.56,78.47,75618,74076,166.64
-boleto,2826802.3,17.96,19539,19539,144.67
-voucher,349874.4,2.22,3745,3077,115.77
+boleto,2826802.30,17.96,19539,19539,144.67
+voucher,349874.40,2.22,3745,3077,115.77
 debit_card,212417.75,1.35,1515,1514,140.27

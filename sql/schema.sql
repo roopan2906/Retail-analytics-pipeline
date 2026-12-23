@@ -1,10 +1,11 @@
 -- =============================================================================
--- Olist retail warehouse: 8 normalized tables and 1 analytical view.
+-- Olist retail warehouse: 8 normalized tables and 2 analytical views.
 --
 -- Written in the SQL subset shared by PostgreSQL 12+ and SQLite 3.35+, so the same
 -- file builds either database. Running it drops and recreates every object.
 -- =============================================================================
 
+DROP VIEW IF EXISTS dashboard_orders;
 DROP VIEW IF EXISTS customer_rfm;
 DROP TABLE IF EXISTS order_reviews;
 DROP TABLE IF EXISTS order_payments;
@@ -168,3 +169,60 @@ SELECT
         ELSE 'Lapsed Low-Value'
     END AS segment
 FROM scored;
+
+-- -----------------------------------------------------------------------------
+-- dashboard_orders: one row per order with every order-level field Power BI needs.
+--   Row-by-row logic lives here, where it is tested, so that DAX only aggregates.
+--   Cohort fields and customer_order_number are NULL for canceled and unavailable orders.
+-- -----------------------------------------------------------------------------
+CREATE VIEW dashboard_orders AS
+WITH payment_methods AS (
+    SELECT
+        order_id,
+        payment_type,
+        ROW_NUMBER() OVER (
+            PARTITION BY order_id ORDER BY SUM(payment_value) DESC, payment_type
+        ) AS method_rank
+    FROM order_payments
+    GROUP BY order_id, payment_type
+),
+customer_sequence AS (
+    SELECT
+        o.order_id,
+        ROW_NUMBER() OVER (
+            PARTITION BY c.customer_unique_id ORDER BY o.order_purchase_timestamp, o.order_id
+        ) AS customer_order_number,
+        MIN(o.order_year_month) OVER (PARTITION BY c.customer_unique_id) AS cohort_month
+    FROM orders AS o
+    INNER JOIN customers AS c ON c.customer_id = o.customer_id
+    WHERE o.order_status NOT IN ('canceled', 'unavailable')
+)
+SELECT
+    o.order_id,
+    c.customer_unique_id,
+    c.customer_city,
+    c.customer_state,
+    o.order_status,
+    CASE WHEN o.order_status IN ('canceled', 'unavailable') THEN 0 ELSE 1 END AS is_net_sale,
+    SUBSTR(CAST(o.order_purchase_timestamp AS VARCHAR(19)), 1, 10)            AS purchase_date,
+    o.order_year_month,
+    o.revenue,
+    pm.payment_type                                                           AS main_payment_type,
+    o.delivery_time_days,
+    o.dispatch_days,
+    o.transit_days,
+    o.delay_days,
+    o.is_late,
+    r.review_score,
+    r.review_bucket,
+    cs.customer_order_number,
+    cs.cohort_month,
+    (CAST(SUBSTR(o.order_year_month, 1, 4) AS INTEGER)
+        - CAST(SUBSTR(cs.cohort_month, 1, 4) AS INTEGER)) * 12
+        + CAST(SUBSTR(o.order_year_month, 6, 2) AS INTEGER)
+        - CAST(SUBSTR(cs.cohort_month, 6, 2) AS INTEGER)                      AS months_since_first_order
+FROM orders AS o
+INNER JOIN customers AS c ON c.customer_id = o.customer_id
+LEFT JOIN payment_methods AS pm ON pm.order_id = o.order_id AND pm.method_rank = 1
+LEFT JOIN customer_sequence AS cs ON cs.order_id = o.order_id
+LEFT JOIN order_reviews AS r ON r.order_id = o.order_id;
