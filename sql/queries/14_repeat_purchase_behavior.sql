@@ -11,7 +11,7 @@ WITH customer_totals AS (
     WHERE o.order_status NOT IN ('canceled', 'unavailable')
     GROUP BY c.customer_unique_id
 ),
-labelled AS (
+labeled AS (
     SELECT
         *,
         CASE
@@ -28,6 +28,6 @@ SELECT
     ROUND(SUM(revenue), 2)                                       AS revenue,
     ROUND(100.0 * SUM(revenue) / SUM(SUM(revenue)) OVER (), 2)   AS revenue_share_pct,
     ROUND(AVG(revenue), 2)                                       AS revenue_per_customer
-FROM labelled
+FROM labeled
 GROUP BY order_band
 ORDER BY order_band;

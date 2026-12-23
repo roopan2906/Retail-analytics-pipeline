@@ -156,11 +156,11 @@ def transform_products(raw: pd.DataFrame, translation: pd.DataFrame) -> pd.DataF
 
 
 def transform_payments(raw: pd.DataFrame) -> pd.DataFrame:
-    """Remove unusable payment rows and fix impossible instalment counts.
+    """Remove unusable payment rows and fix impossible installment counts.
 
     Rules:
         * Drop exact duplicates and the ``not_defined`` rows, which all carry 0.00.
-        * Zero-instalment credit card payments become one instalment.
+        * Zero-installment credit card payments become one installment.
     """
     payments = raw.drop_duplicates(["order_id", "payment_sequential"])
     payments = payments[payments["payment_type"] != "not_defined"]

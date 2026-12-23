@@ -20,7 +20,7 @@ gaps AS (
        AND second_order.order_number = 2
     WHERE first_order.order_number = 1
 ),
-labelled AS (
+labeled AS (
     SELECT
         gap_days,
         CASE
@@ -39,6 +39,6 @@ SELECT
     ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 1)           AS share_pct,
     ROUND(100.0 * SUM(COUNT(*)) OVER (ORDER BY time_to_second_order)
         / SUM(COUNT(*)) OVER (), 1)                              AS cumulative_share_pct
-FROM labelled
+FROM labeled
 GROUP BY time_to_second_order
 ORDER BY time_to_second_order;

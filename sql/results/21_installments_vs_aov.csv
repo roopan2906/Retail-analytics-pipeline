@@ -1,6 +1,6 @@
 installment_plan,orders,order_share_pct,revenue_share_pct,avg_order_value
 1. Paid at once,25029,33.1,20.2,101.3
-2. 2-3 instalments,22549,29.8,24.4,135.68
-3. 4-6 instalments,16022,21.2,23.3,182.23
-4. 7-9 instalments,6449,8.5,13.8,268.47
-5. 10+ instalments,5569,7.4,18.3,411.67
+2. 2-3 installments,22549,29.8,24.4,135.68
+3. 4-6 installments,16022,21.2,23.3,182.23
+4. 7-9 installments,6449,8.5,13.8,268.47
+5. 10+ installments,5569,7.4,18.3,411.67

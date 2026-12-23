@@ -1,4 +1,4 @@
-"""Run the full pipeline: extract, transform, load, then analyse.
+"""Run the full pipeline: extract, transform, load, then analyze.
 
 Usage:
     python etl/run_etl.py                                        # SQLite
@@ -51,7 +51,7 @@ def main() -> None:
     with closing(connect(database_url)) as connection:
         logger.info("=== 3/4 LOAD (%s) ===", "PostgreSQL" if database_url else "SQLite")
         load_all(connection, clean)
-        logger.info("=== 4/4 ANALYSE ===")
+        logger.info("=== 4/4 ANALYZE ===")
         query_count = run_all_queries(connection)
 
     print_summary(raw, clean)

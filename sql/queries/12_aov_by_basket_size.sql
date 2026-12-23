@@ -13,7 +13,7 @@ WITH baskets AS (
     WHERE o.order_status NOT IN ('canceled', 'unavailable')
     GROUP BY o.order_id, o.revenue
 ),
-labelled AS (
+labeled AS (
     SELECT
         *,
         CASE
@@ -33,6 +33,6 @@ SELECT
     ROUND(1.0 * SUM(freight) / SUM(items), 2)          AS freight_per_item,
     ROUND(100.0 * AVG(CASE WHEN different_products > 1 THEN 1 ELSE 0 END), 1)
         AS mixed_basket_pct
-FROM labelled
+FROM labeled
 GROUP BY basket_size
 ORDER BY basket_size;

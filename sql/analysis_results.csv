@@ -1742,22 +1742,22 @@ query,row_number,column_name,value
 21_installments_vs_aov,1,order_share_pct,33.1
 21_installments_vs_aov,1,revenue_share_pct,20.2
 21_installments_vs_aov,1,avg_order_value,101.3
-21_installments_vs_aov,2,installment_plan,2. 2-3 instalments
+21_installments_vs_aov,2,installment_plan,2. 2-3 installments
 21_installments_vs_aov,2,orders,22549
 21_installments_vs_aov,2,order_share_pct,29.8
 21_installments_vs_aov,2,revenue_share_pct,24.4
 21_installments_vs_aov,2,avg_order_value,135.68
-21_installments_vs_aov,3,installment_plan,3. 4-6 instalments
+21_installments_vs_aov,3,installment_plan,3. 4-6 installments
 21_installments_vs_aov,3,orders,16022
 21_installments_vs_aov,3,order_share_pct,21.2
 21_installments_vs_aov,3,revenue_share_pct,23.3
 21_installments_vs_aov,3,avg_order_value,182.23
-21_installments_vs_aov,4,installment_plan,4. 7-9 instalments
+21_installments_vs_aov,4,installment_plan,4. 7-9 installments
 21_installments_vs_aov,4,orders,6449
 21_installments_vs_aov,4,order_share_pct,8.5
 21_installments_vs_aov,4,revenue_share_pct,13.8
 21_installments_vs_aov,4,avg_order_value,268.47
-21_installments_vs_aov,5,installment_plan,5. 10+ instalments
+21_installments_vs_aov,5,installment_plan,5. 10+ installments
 21_installments_vs_aov,5,orders,5569
 21_installments_vs_aov,5,order_share_pct,7.4
 21_installments_vs_aov,5,revenue_share_pct,18.3
@@ -1769,6 +1769,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,1,neutral_pct,7.5
 22_reviews_by_delay,1,negative_pct,9.0
 22_reviews_by_delay,1,one_star_pct,6.5
+22_reviews_by_delay,1,share_of_all_negative_pct,51.9
 22_reviews_by_delay,2,arrival,2. 1-7 days early
 22_reviews_by_delay,2,reviews,17234
 22_reviews_by_delay,2,avg_review_score,4.2
@@ -1776,6 +1777,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,2,neutral_pct,9.9
 22_reviews_by_delay,2,negative_pct,10.2
 22_reviews_by_delay,2,one_star_pct,7.1
+22_reviews_by_delay,2,share_of_all_negative_pct,14.4
 22_reviews_by_delay,3,arrival,3. On the promised day
 22_reviews_by_delay,3,reviews,1280
 22_reviews_by_delay,3,avg_review_score,4.03
@@ -1783,6 +1785,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,3,neutral_pct,13.9
 22_reviews_by_delay,3,negative_pct,12.4
 22_reviews_by_delay,3,one_star_pct,8.5
+22_reviews_by_delay,3,share_of_all_negative_pct,1.3
 22_reviews_by_delay,4,arrival,4. 1-3 days late
 22_reviews_by_delay,4,reviews,1852
 22_reviews_by_delay,4,avg_review_score,3.29
@@ -1790,6 +1793,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,4,neutral_pct,14.7
 22_reviews_by_delay,4,negative_pct,32.1
 22_reviews_by_delay,4,one_star_pct,25.1
+22_reviews_by_delay,4,share_of_all_negative_pct,4.8
 22_reviews_by_delay,5,arrival,5. 4-7 days late
 22_reviews_by_delay,5,reviews,1748
 22_reviews_by_delay,5,avg_review_score,2.1
@@ -1797,6 +1801,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,5,neutral_pct,9.8
 22_reviews_by_delay,5,negative_pct,67.7
 22_reviews_by_delay,5,one_star_pct,58.6
+22_reviews_by_delay,5,share_of_all_negative_pct,9.6
 22_reviews_by_delay,6,arrival,6. More than 7 days late
 22_reviews_by_delay,6,reviews,2781
 22_reviews_by_delay,6,avg_review_score,1.7
@@ -1804,6 +1809,7 @@ query,row_number,column_name,value
 22_reviews_by_delay,6,neutral_pct,9.0
 22_reviews_by_delay,6,negative_pct,79.3
 22_reviews_by_delay,6,one_star_pct,69.8
+22_reviews_by_delay,6,share_of_all_negative_pct,18.0
 23_review_delay_correlation,1,delivery_measure,is_late
 23_review_delay_correlation,1,orders,95824
 23_review_delay_correlation,1,correlation_with_review_score,-0.392

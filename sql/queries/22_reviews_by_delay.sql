@@ -24,7 +24,10 @@ SELECT
     ROUND(100.0 * AVG(CASE WHEN review_bucket = 'positive' THEN 1 ELSE 0 END), 1) AS positive_pct,
     ROUND(100.0 * AVG(CASE WHEN review_bucket = 'neutral' THEN 1 ELSE 0 END), 1)  AS neutral_pct,
     ROUND(100.0 * AVG(CASE WHEN review_bucket = 'negative' THEN 1 ELSE 0 END), 1) AS negative_pct,
-    ROUND(100.0 * AVG(CASE WHEN review_score = 1 THEN 1 ELSE 0 END), 1)           AS one_star_pct
+    ROUND(100.0 * AVG(CASE WHEN review_score = 1 THEN 1 ELSE 0 END), 1)           AS one_star_pct,
+    ROUND(100.0 * SUM(CASE WHEN review_bucket = 'negative' THEN 1 ELSE 0 END)
+        / SUM(SUM(CASE WHEN review_bucket = 'negative' THEN 1 ELSE 0 END)) OVER (), 1)
+        AS share_of_all_negative_pct
 FROM delivered
 GROUP BY arrival
 ORDER BY arrival;
