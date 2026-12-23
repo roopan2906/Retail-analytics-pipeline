@@ -9,8 +9,8 @@ item price without freight.
 
 | # | Recommendation | Key number |
 |---|---|---|
-| 1 | Fix late deliveries at the carrier, starting with Rio de Janeiro | 6.8% of deliveries cause 32% of negative reviews |
-| 2 | Win the second order within 30 days | 97% of customers never return |
+| 1 | Fix late deliveries at the carrier, starting with Rio de Janeiro | 6.8% of deliveries account for 32% of negative reviews |
+| 2 | Win the second order within 30 days | 97% of customers ordered only once |
 | 3 | Put weak sellers on an improvement plan | 43 sellers at risk, holding 5.9% of product revenue |
 | 4 | Promote installments on premium products | 20% of items earn 56% of product revenue |
 | 5 | Reduce the freight burden on small orders | Freight adds 47% to the price of budget items |
@@ -19,7 +19,7 @@ item price without freight.
 
 ## 1. Fix late deliveries at the carrier, starting with Rio de Janeiro
 
-**Insight.** Only 6.8% of delivered orders (6,534) arrive late, but they produce 32% of all negative reviews.
+**Insight.** Only 6.8% of delivered orders (6,534) arrive late, but they account for 32% of all negative reviews.
 The average score falls from 4.03 on the promised day to 2.10 when an order is 4 to 7 days late, and to 1.70
 after that. The delay happens mostly in transit: late orders spend 27.9 days with the carrier, compared with
 8.0 days for on-time orders. In 72% of late orders the seller had handed over the parcel on time.
