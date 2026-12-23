@@ -1,0 +1,7 @@
+time_to_second_order,customers,share_pct,cumulative_share_pct
+1. Same day,869,30.1,30.1
+2. 1-7 days,208,7.2,37.3
+3. 8-30 days,392,13.6,50.9
+4. 31-90 days,503,17.4,68.3
+5. 91-180 days,423,14.6,82.9
+6. Over 180 days,493,17.1,100.0

@@ -1,0 +1,3 @@
+delivery_result,orders,avg_dispatch_days,avg_transit_days,seller_missed_deadline_pct
+On time,89936,3.03,7.99,7.7
+Late,6534,6.06,27.89,27.8

@@ -1,0 +1,9 @@
+segment,customers,customer_share_pct,avg_recency_days,avg_orders,avg_revenue,revenue,revenue_share_pct
+New High-Value,14642,15.41,141.0,1.0,303.08,4437684.85,28.2
+Lapsed High-Value,13995,14.73,444.0,1.0,309.25,4327964.49,27.5
+Cooling One-Time,18376,19.35,269.0,1.0,152.07,2794449.02,17.75
+Lapsed Low-Value,22972,24.18,445.0,1.0,72.8,1672399.16,10.63
+New Low-Value,22117,23.28,139.0,1.0,73.07,1616105.37,10.27
+Champions,1237,1.3,137.0,2.16,321.78,398037.14,2.53
+At-Risk Repeat,1029,1.08,432.0,2.08,293.44,301952.87,1.92
+Loyal,622,0.65,267.0,2.09,306.34,190544.11,1.21
