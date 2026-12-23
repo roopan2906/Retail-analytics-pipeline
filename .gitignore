@@ -1,0 +1,19 @@
+# Data: large files, rebuilt by `python etl/run_etl.py`
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/warehouse.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Local secrets and OS / editor files
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
